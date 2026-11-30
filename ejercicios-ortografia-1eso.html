@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ortografía 1º ESO · 80 ejercicios</title>
+<meta name="description" content="80 ejercicios de ortografía de 1º de ESO que se corrigen solos y explican el porqué: tildes, hiatos, diacríticas, b/v, g/j, h, ll/y, c/z, r/rr, x, mayúsculas y signos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;800&family=Caveat:wght@700&display=swap">
+<style>
+/* VOICE everyday learning, cercano y claro para una alumna de 12 años
+   IDEA las fichas de ortografía del cuaderno, corregidas con boli rojo y verde
+   PICTURE la propia ficha: tarjetas numeradas a mano que se corrigen al momento
+   COLOUR tapa azul cuaderno, papel blanco, rojo para fallos, verde para aciertos
+   TYPE Fredoka títulos, Nunito texto, Caveat para los números escritos a mano
+   LAYOUT tapa con progreso, pestañas de 4 fichas, rejilla de tarjetas; en móvil una columna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10152a);--ink:light-dark(#1d2233,#e8ecf7);--soft:light-dark(#5b6478,#a7b0c8);--cover:light-dark(#2349b8,#17306f);--panel:light-dark(#f2f5fc,#161c33);--line:light-dark(#d8deeb,#2a3250);--red:light-dark(#d7263d,#ff6b7d);--ok:light-dark(#18864b,#4fd18b);--hl:light-dark(#ffe14d,#6b5a00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Fredoka,Nunito,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.1;margin:0}
+.cover{background:var(--cover);color:#fff}
+.cover h1{font-size:clamp(32px,5vw,48px);text-wrap:balance}
+.cover p{margin:8px 0 0;font-size:17px;max-width:62ch;color:#dfe7ff}
+.big{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:22px}
+.big .bar{flex:1 1 240px;height:14px;border-radius:7px;background:color-mix(in srgb,#fff 22%,transparent);overflow:hidden}
+.big .bar i{display:block;height:100%;width:0;background:#7ee2a8;transition:width .3s}
+.big b{font:600 clamp(24px,3vw,30px)/1 Fredoka,sans-serif;white-space:nowrap}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 16px}
+.tabs button{min-height:60px;padding:8px 12px;text-align:left;line-height:1.25;display:flex;flex-direction:column;justify-content:center}
+.tabs button small{font-weight:600;color:var(--soft);font-size:13px}
+.tabs button[aria-pressed=true]{background:var(--cover);border-color:var(--cover);color:#fff}
+.tabs button[aria-pressed=true] small{color:#dfe7ff}
+@media(max-width:760px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+button{font:800 16px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--soft)}
+button:disabled{cursor:default}
+button:focus-visible,input:focus{outline:3px solid var(--hl);outline-offset:2px}
+.go{background:var(--red);border-color:var(--red);color:#fff}
+.go:disabled{opacity:.45}
+.head h2{font-size:clamp(24px,3vw,30px)}
+.head p{color:var(--soft);margin:4px 0 14px;max-width:70ch}
+.prog{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 18px}
+.prog .bar{flex:1 1 200px;height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.prog .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+#score{font-weight:800;white-space:nowrap}
+.chk{display:flex;align-items:center;gap:8px;font-weight:700;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--red)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.ex{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--panel)}
+.ex.good{border-color:color-mix(in srgb,var(--ok) 55%,var(--line))}
+.ex.bad{border-color:color-mix(in srgb,var(--red) 55%,var(--line))}
+.tema{font-size:13px;font-weight:800;color:var(--soft);margin:0 0 6px}
+.q{display:flex;gap:10px;align-items:flex-start}
+.q p{margin:0;font-size:18px}
+.qn{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid var(--line);font:700 19px/28px Caveat,cursive;text-align:center}
+.good .qn{border-color:var(--ok);color:var(--ok)}
+.bad .qn{border-color:var(--red);color:var(--red)}
+.blank{display:inline-block;min-width:4em;border-bottom:2px solid var(--soft);text-align:center;font-weight:800}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.opts.col{flex-direction:column;align-items:stretch}
+.opts.col button{text-align:left;padding:8px 14px;line-height:1.35}
+.opts button.ok{border-color:var(--ok);color:var(--ok)}
+.opts button.ko{border-color:var(--red);color:var(--red);text-decoration:line-through}
+.opts input{font:16px Nunito,sans-serif;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:min(100%,14em)}
+.why{font-size:15px;color:var(--soft);margin:10px 0 0}
+.why b{color:var(--ink)}
+.sol{font-weight:800;color:var(--ok)}
+.pager{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:22px}
+.empty{color:var(--soft);font-style:italic}
+footer{padding:18px max(5vw,16px) 28px;color:var(--soft);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header class="band cover"><div class="wrap">
+  <h1>80 ejercicios de ortografía · 1º de ESO</h1>
+  <p>Cuatro fichas de 20. Cada respuesta se corrige al momento y te explica el porqué. Tu progreso se guarda en este navegador.</p>
+  <div class="big"><div class="bar"><i id="totBar"></i></div><b id="tot">0 / 80</b></div>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <div class="tabs" id="tabs" role="group" aria-label="Fichas"></div>
+  <div class="head"><h2 id="fTitle"></h2><p id="fSub"></p></div>
+  <div class="prog">
+    <div class="bar"><i id="fBar"></i></div><span id="score"></span>
+    <label class="chk"><input type="checkbox" id="onlyBad"> Solo los fallados</label>
+    <button id="reset">Repetir esta ficha</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="pager"><button id="prev">← Ficha anterior</button><button id="next" class="go">Siguiente ficha →</button></div>
+</div></main>
+<footer>Ortografía según las normas de la RAE (2010). Tilde: la marca escrita; sílaba tónica: la que suena más fuerte.</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const FICHAS = [
+  {t:'Agudas, llanas y esdrújulas', s:'Busca la sílaba que suena más fuerte y mira en qué letra acaba la palabra.'},
+  {t:'Hiatos, diacríticas y preguntas', s:'Vocales que se separan, palabras que se escriben igual y qué, quién, dónde…'},
+  {t:'B / V, G / J y H', s:'Las letras que suenan igual y no se escriben igual.'},
+  {t:'LL / Y, C / Z, R / RR, X, mayúsculas y signos', s:'Más letras dudosas, mayúsculas, comas y palabras que se confunden.'}
+];
+const EJ = [
+  // Ficha 1
+  {tema:'Agudas',escribe:'balon',sol:'balón',pista:'ba-LÓN: suena fuerte la última sílaba (aguda) y acaba en n. Lleva tilde.'},
+  {tema:'Agudas',frase:'Hoy comemos ___ con tomate.',opciones:['arróz','arroz'],correcta:1,pista:'a-RROZ: aguda acabada en z, que no es n, s ni vocal. Sin tilde.'},
+  {tema:'Agudas',frase:'Mi padre toma ___ por la mañana.',opciones:['cafe','café'],correcta:1,pista:'ca-FÉ: aguda acabada en vocal. Lleva tilde.'},
+  {tema:'Agudas',frase:'Mi perro está muy ___.',opciones:['feliz','felíz'],correcta:0,pista:'fe-LIZ: aguda acabada en z. Sin tilde.'},
+  {tema:'Agudas',escribe:'jamas',sol:'jamás',pista:'ja-MÁS: aguda acabada en s. Lleva tilde.'},
+  {tema:'Agudas',frase:'Vamos a ___ al parque.',opciones:['jugar','jugár'],correcta:0,pista:'ju-GAR: aguda acabada en r. Los verbos sin conjugar (jugar, comer, vivir) nunca llevan tilde.'},
+  {tema:'Llanas',escribe:'futbol',sol:'fútbol',pista:'FÚT-bol: suena fuerte la penúltima (llana) y acaba en l. Lleva tilde.'},
+  {tema:'Llanas',frase:'Se me ha olvidado el ___ en casa.',opciones:['movil','móvil'],correcta:1,pista:'MÓ-vil: llana acabada en l. Lleva tilde.'},
+  {tema:'Llanas',frase:'Tengo un ___ con fotos del verano.',opciones:['álbum','album'],correcta:0,pista:'ÁL-bum: llana acabada en m. Lleva tilde.'},
+  {tema:'Llanas',frase:'Mi profesora es muy ___.',opciones:['jóven','joven'],correcta:1,pista:'JO-ven: llana acabada en n. Las llanas en n, s o vocal van sin tilde.'},
+  {tema:'Llanas',frase:'Es un ejercicio muy ___.',opciones:['dificil','difícil'],correcta:1,pista:'di-FÍ-cil: llana acabada en l. Lleva tilde.'},
+  {tema:'Llanas',escribe:'debil',sol:'débil',pista:'DÉ-bil: llana acabada en l. Lleva tilde.'},
+  {tema:'Esdrújulas',escribe:'telefono',sol:'teléfono',pista:'te-LÉ-fo-no: suena fuerte la antepenúltima. Esdrújula, tilde siempre.'},
+  {tema:'Esdrújulas',frase:'Abre el libro por la ___ 20.',opciones:['pagina','página'],correcta:1,pista:'PÁ-gi-na: esdrújula. Tilde siempre.'},
+  {tema:'Esdrújulas',frase:'Nos vemos el ___ por la tarde.',opciones:['miércoles','miercoles'],correcta:0,pista:'MIÉR-co-les: esdrújula. Tilde siempre.'},
+  {tema:'Esdrújulas',escribe:'platano',sol:'plátano',pista:'PLÁ-ta-no: esdrújula. Tilde siempre.'},
+  {tema:'Esdrújulas',frase:'Anoche vimos una ___ de miedo.',opciones:['película','pelicula'],correcta:0,pista:'pe-LÍ-cu-la: esdrújula. Tilde siempre.'},
+  {tema:'Plurales',escribe:'joven',q:'Escribe el plural de',sol:'jóvenes',pista:'JÓ-ve-nes: al ganar una sílaba pasa a ser esdrújula y gana la tilde.'},
+  {tema:'Plurales',escribe:'imagen',q:'Escribe el plural de',sol:'imágenes',pista:'i-MÁ-ge-nes: en plural es esdrújula, así que lleva tilde (imagen no la lleva).'},
+  {tema:'Plurales',frase:'Por la calle pasan muchos ___.',opciones:['camiónes','camiones'],correcta:1,pista:'ca-MIO-nes: en plural es llana acabada en s. Pierde la tilde que tenía camión.'},
+  // Ficha 2
+  {tema:'Hiatos',escribe:'dia',sol:'día',pista:'DÍ-a: la í suena fuerte y se separa de la a. Hiato, con tilde.'},
+  {tema:'Hiatos',frase:'El ___ está lleno de peces.',opciones:['rio','río'],correcta:1,pista:'RÍ-o: la í suena fuerte y se separa. Hiato, con tilde.'},
+  {tema:'Hiatos',frase:'Mi ___ se llama Lucas.',opciones:['tío','tio'],correcta:0,pista:'TÍ-o: hiato con la í fuerte. Lleva tilde.'},
+  {tema:'Hiatos',escribe:'buho',sol:'búho',pista:'BÚ-ho: la ú suena fuerte y se separa de la o. La h del medio no cambia nada: tilde.'},
+  {tema:'Hiatos',frase:'Nos ___ mucho con la película.',opciones:['reímos','reimos'],correcta:0,pista:'re-Í-mos: la í se separa y suena fuerte. Hiato, con tilde.'},
+  {tema:'Hiatos',frase:'Mi abuela siempre ___ que hay que leer.',opciones:['decia','decía'],correcta:1,pista:'de-CÍ-a: como tenía o comía, la í del final lleva tilde.'},
+  {tema:'Diptongos',frase:'Hay mucho ___ en la calle.',opciones:['ruído','ruido'],correcta:1,pista:'RUI-do: ui va siempre junto en la misma sílaba (diptongo). Es llana acabada en vocal: sin tilde.'},
+  {tema:'Monosílabos',frase:'Mi tía me ___ un regalo.',opciones:['dio','dió'],correcta:0,pista:'Dio tiene una sola sílaba. Los monosílabos no llevan tilde, salvo las diacríticas.'},
+  {tema:'Monosílabos',frase:'Me duele el ___ derecho.',opciones:['pié','pie'],correcta:1,pista:'Pie es monosílabo: sin tilde.'},
+  {tema:'Diacríticas',frase:'___ siempre me ayuda con los deberes.',opciones:['El','Él'],correcta:1,pista:'Él con tilde es una persona (él, ella). El sin tilde va delante de un nombre: el libro.'},
+  {tema:'Diacríticas',frase:'___ perro se llama Toby.',opciones:['Tú','Tu'],correcta:1,pista:'Tu sin tilde dice de quién es algo: tu perro. Tú con tilde es la persona: tú corres.'},
+  {tema:'Diacríticas',frase:'Iré a la fiesta ___ me invitas.',opciones:['sí','si'],correcta:1,pista:'Si sin tilde pone una condición. Sí con tilde es afirmar: sí, voy.'},
+  {tema:'Diacríticas',frase:'No ___ preocupes, ya voy.',opciones:['té','te'],correcta:1,pista:'Te sin tilde: te llamo, te quiero. Té con tilde es la bebida.'},
+  {tema:'Diacríticas',frase:'Quiero ___ zumo, por favor.',opciones:['más','mas'],correcta:0,pista:'Más con tilde es cantidad. Truco: si puedes decir «menos», lleva tilde.'},
+  {tema:'Diacríticas',frase:'Ojalá mi madre me ___ permiso.',opciones:['de','dé'],correcta:1,pista:'Dé con tilde es del verbo dar. De sin tilde: la casa de Ana.'},
+  {tema:'Interrogativos',frase:'No sé ___ he dejado el abrigo.',opciones:['donde','dónde'],correcta:1,pista:'Es una pregunta escondida (¿dónde lo he dejado?): dónde lleva tilde.'},
+  {tema:'Interrogativos',frase:'¿___ quieres de merienda?',opciones:['Que','Qué'],correcta:1,pista:'Qué pregunta, así que lleva tilde.'},
+  {tema:'Interrogativos',frase:'El libro ___ me prestaste es genial.',opciones:['qué','que'],correcta:1,pista:'Aquí que no pregunta ni exclama: une dos partes de la frase. Sin tilde.'},
+  {tema:'Interrogativos',frase:'¿___ es esa chica?',opciones:['Quien','Quién'],correcta:1,pista:'Quién pregunta: lleva tilde.'},
+  {tema:'Adverbios en -mente',frase:'Lo hizo muy ___.',opciones:['rápidamente','rapidamente'],correcta:0,pista:'Las palabras en -mente conservan la tilde de la primera parte: rápido, rápidamente; fácil, fácilmente.'},
+  // Ficha 3
+  {tema:'B / V',frase:'Los niños ___ en el patio.',opciones:['jugavan','jugaban'],correcta:1,pista:'Los verbos en pasado acabados en -aba, -aban van siempre con b.'},
+  {tema:'B / V',frase:'Mi ___ me cuenta cuentos.',opciones:['abuelo','avuelo'],correcta:0,pista:'Las palabras que empiezan por abu- y abo- van con b: abuelo, abogado.'},
+  {tema:'B / V',frase:'Voy a ___ mis gafas.',opciones:['vuscar','buscar'],correcta:1,pista:'Las palabras que empiezan por bu-, bur- y bus- van con b: buscar, burro, bufanda.'},
+  {tema:'B / V',frase:'Tiene mucha ___ para dibujar.',opciones:['habilidad','havilidad'],correcta:0,pista:'Las palabras en -bilidad van con b: habilidad, amabilidad. Excepciones: movilidad y civilidad.'},
+  {tema:'B / V',frase:'Mañana voy a ___ las notas.',opciones:['recivir','recibir'],correcta:1,pista:'Los verbos acabados en -bir van con b: recibir, subir. Excepto hervir, servir y vivir.'},
+  {tema:'B / V',frase:'Te ___ a mi cumpleaños.',opciones:['imbito','invito'],correcta:1,pista:'Después de n se escribe v: invitar, enviar, invierno.'},
+  {tema:'B / V',frase:'Tienes que ___ la respuesta.',opciones:['adibinar','adivinar'],correcta:1,pista:'Después de d se escribe v: adivinar, advertir, adverbio.'},
+  {tema:'B / V',frase:'El león es un animal ___.',opciones:['carnívoro','carníboro'],correcta:0,pista:'Las palabras en -ívoro van con v: carnívoro, herbívoro. Excepción: víbora.'},
+  {tema:'B / V',frase:'Hay que ___ los charcos.',opciones:['ebitar','evitar'],correcta:1,pista:'Las palabras que empiezan por eva-, eve-, evi-, evo- van con v: evitar, evento.'},
+  {tema:'B / V',frase:'Ayer ___ en casa de mi amiga.',opciones:['estuve','estube'],correcta:0,pista:'Estar, tener y andar en pasado van con v: estuve, tuve, anduve.'},
+  {tema:'B / V',frase:'Esta mochila es ___.',opciones:['nueba','nueva'],correcta:1,pista:'Los adjetivos acabados en -ava, -avo, -eva, -evo, -iva, -ivo van con v: nueva, octavo, breve.'},
+  {tema:'G / J',frase:'Toco la ___ en clase de música.',opciones:['guitarra','gitarra'],correcta:0,pista:'Delante de e, i, para que suene g suave se escribe gu: guitarra, guerra.'},
+  {tema:'G / J',escribe:'pinguino',sol:'pingüino',pista:'Cuando la u sí suena entre g y e o i, lleva diéresis (¨): pingüino, cigüeña.'},
+  {tema:'G / J',frase:'Mira qué ___ tan bonita.',opciones:['imajen','imagen'],correcta:1,pista:'Las palabras acabadas en -gen van con g: imagen, origen, virgen.'},
+  {tema:'G / J',frase:'Hay que ___ el medio ambiente.',opciones:['protejer','proteger'],correcta:1,pista:'Los verbos acabados en -ger y -gir van con g: proteger, coger, dirigir.'},
+  {tema:'G / J',frase:'Mi tío es ___.',opciones:['relojero','relogero'],correcta:0,pista:'Las palabras en -jero, -jera y -jería van con j: relojero, cerrajería.'},
+  {tema:'G / J',frase:'Mi padre ___ el coche hasta el pueblo.',opciones:['condujo','condugo'],correcta:0,pista:'Los verbos acabados en -ducir hacen el pasado con j: conduje, condujo, tradujo.'},
+  {tema:'H',frase:'Hay mucha ___ en el baño.',opciones:['umedad','humedad'],correcta:1,pista:'Las palabras que empiezan por hum- más vocal llevan h: humedad, humo, humano.'},
+  {tema:'H',frase:'El ___ es un animal enorme.',opciones:['hipopótamo','ipopótamo'],correcta:0,pista:'Las palabras que empiezan por hidr-, hiper- e hipo- llevan h: hipopótamo, hidratar.'},
+  {tema:'H',frase:'Mis padres ___ ido al cine.',opciones:['an','han'],correcta:1,pista:'Han es del verbo haber (han ido, han comido): con h.'},
+  // Ficha 4
+  {tema:'LL / Y',frase:'El ___ visitó el colegio.',opciones:['rey','rei'],correcta:0,pista:'Al final de palabra, el sonido i detrás de vocal y sin fuerza se escribe y: rey, hoy, muy.'},
+  {tema:'LL / Y',frase:'¡___ gol más bonito!',opciones:['Valla','Vaya','Baya'],correcta:1,pista:'Vaya expresa sorpresa (y es del verbo ir). Valla es una cerca. Baya es un fruto pequeño.'},
+  {tema:'LL / Y',frase:'No creo que ___ examen mañana.',opciones:['halla','haya','aya'],correcta:1,pista:'Haya es del verbo haber. Halla es del verbo hallar, que significa encontrar.'},
+  {tema:'LL / Y',frase:'___ es mi cumpleaños.',opciones:['Oi','Hoy','Hoi'],correcta:1,pista:'Hoy lleva h al principio y y al final (como rey o muy).'},
+  {tema:'C / Z',frase:'Tengo ___ años.',opciones:['doze','doce'],correcta:1,pista:'Delante de e e i se escribe c, no z: doce, cine, cielo.'},
+  {tema:'C / Z',escribe:'luz',q:'Escribe el plural de',sol:'luces',pista:'Si acaba en z, el plural se hace con c: luz, luces.'},
+  {tema:'C / CC',frase:'Hoy toca la ___ 5 de Lengua.',opciones:['lección','leción','lexión'],correcta:0,pista:'Se escribe cc cuando en la familia de la palabra hay ct: lección (lector), acción (acto).'},
+  {tema:'C / Z',frase:'Yo no ___ a tu primo.',opciones:['conosco','conozco'],correcta:1,pista:'Los verbos acabados en -cer y -cir hacen formas en -zco: conozco, parezco, conduzco.'},
+  {tema:'R / RR',frase:'El ___ de mi vecino ladra mucho.',opciones:['pero','perro'],correcta:1,pista:'Entre vocales, si la r suena fuerte se escribe rr: perro. Con una r suena suave: pero.'},
+  {tema:'R / RR',frase:'Mi amigo ___ es muy gracioso.',opciones:['Enrrique','Enrique'],correcta:1,pista:'Después de n, l o s se escribe una sola r aunque suene fuerte: Enrique, honra.'},
+  {tema:'R / RR',escribe:'peliroja',sol:'pelirroja',pista:'Al juntar dos palabras, si la segunda empieza por r se escribe rr: peli + roja = pelirroja.'},
+  {tema:'X / S',frase:'Hemos hecho una ___ al museo.',opciones:['escursión','excursión'],correcta:1,pista:'Excursión se escribe con x, como examen o exterior. Al hablar suena parecido a s, pero se escribe x.'},
+  {tema:'X / S',frase:'La profe nos lo ___ muy bien.',opciones:['esplicó','explicó'],correcta:1,pista:'Delante de pl y pr casi siempre se escribe ex-: explicar, expresar, explorar.'},
+  {tema:'Mayúsculas',frase:'Elige la frase bien escrita:',opciones:['Mi perro Toby ladra mucho.','Mi perro toby ladra mucho.','mi Perro Toby ladra mucho.'],correcta:0,pista:'Mayúscula al empezar y en los nombres propios, también los de mascotas.'},
+  {tema:'Mayúsculas',frase:'Elige la frase bien escrita:',opciones:['Estudio Inglés y Francés.','Estudio inglés y francés.'],correcta:1,pista:'Los idiomas y las nacionalidades van en minúscula: inglés, francesa, español.'},
+  {tema:'Mayúsculas',frase:'Elige la frase bien escrita:',opciones:['¿Vienes? te espero fuera.','¿Vienes? Te espero fuera.'],correcta:1,pista:'Después de un ? que cierra la frase, la siguiente empieza con mayúscula.'},
+  {tema:'Signos',frase:'Elige la frase bien escrita:',opciones:['Mamá ven aquí.','Mamá, ven aquí.'],correcta:1,pista:'Cuando llamas a alguien por su nombre, se separa con coma: Mamá, ven aquí.'},
+  {tema:'Signos',frase:'Elige la frase bien escrita:',opciones:['Compré pan, leche, huevos y fruta.','Compré pan, leche, huevos, y fruta.','Compré pan leche huevos y fruta.'],correcta:0,pista:'En una lista, comas entre las cosas, pero no antes de la y final.'},
+  {tema:'Se confunden',frase:'Yo ___ quiero ir.',opciones:['tan bien','también'],correcta:1,pista:'También (junto) significa además. Tan bien (separado) es muy bien: lo hiciste tan bien que…'},
+  {tema:'Se confunden',frase:'Caminamos ___ el río.',opciones:['Asia','hacia','hacía'],correcta:1,pista:'Hacia indica dirección. Hacía es del verbo hacer. Asia es un continente.'}
+];
+const PER = 20;
+const norm = s => String(s).normalize('NFC').trim().replace(/[.,;:!?¡¿]+$/, '').toLocaleLowerCase('es');
+let A = {}, page = 0, onlyBad = false;
+try { A = JSON.parse(localStorage.getItem('orto80') || '{}') || {}; } catch (e) {}
+try { page = Math.min(3, Math.max(0, Number(localStorage.getItem('orto80-p')) || 0)); } catch (e) {}
+if (/^#ficha-[1-4]$/.test(location.hash)) page = Number(location.hash.slice(7)) - 1;
+const save = () => { try { localStorage.setItem('orto80', JSON.stringify(A)); localStorage.setItem('orto80-p', page); } catch (e) {} };
+
+function stats(p) {
+  let done = 0, good = 0;
+  for (let i = p * PER; i < p * PER + PER; i++) if (A[i]) { done++; if (A[i].ok) good++; }
+  return {done, good};
+}
+
+function card(e, i) {
+  const a = A[i], st = a ? (a.ok ? ' good' : ' bad') : '';
+  let body;
+  if (e.escribe) {
+    body = '<div class="q"><span class="qn">' + (i + 1) + '</span><p>' + esc(e.q || 'Escribe bien esta palabra:') + ' <b>' + esc(e.escribe) + '</b></p></div>'
+      + (a ? '<p class="why">' + (a.ok ? '<b>¡Bien!</b> ' : 'Has escrito «' + esc(a.v) + '». Lo correcto es <span class="sol">' + esc(e.sol) + '</span>. ') + esc(e.pista) + '</p>'
+           : '<form class="opts" data-w="' + i + '"><input id="in' + i + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tu respuesta al ejercicio ' + (i + 1) + '"><button>Comprobar</button></form>');
+  } else {
+    const parts = e.frase.split('___');
+    const frase = parts.length > 1 ? esc(parts[0]) + '<span class="blank">' + (a ? esc(e.opciones[a.v]) : '&nbsp;') + '</span>' + esc(parts[1]) : esc(e.frase);
+    const long = e.opciones.some(o => o.length > 14);
+    body = '<div class="q"><span class="qn">' + (i + 1) + '</span><p>' + frase + '</p></div>'
+      + '<div class="opts' + (long ? ' col' : '') + '">' + e.opciones.map((o, j) => {
+        const cls = !a ? '' : j === e.correcta ? 'ok' : j === a.v ? 'ko' : '';
+        return '<button data-e="' + i + '" data-j="' + j + '" class="' + cls + '"' + (a ? ' disabled' : '') + '>' + esc(o) + '</button>';
+      }).join('') + '</div>'
+      + (a ? '<p class="why">' + (a.ok ? '<b>¡Bien!</b> ' : '<b>Casi.</b> ') + esc(e.pista) + '</p>' : '');
+  }
+  return '<div class="ex' + st + '"><p class="tema">' + esc(e.tema) + '</p>' + body + '</div>';
+}
+
+function render() {
+  const f = FICHAS[page], {done, good} = stats(page);
+  $('#tabs').innerHTML = FICHAS.map((x, p) => { const s = stats(p); return '<button data-p="' + p + '" aria-pressed="' + (p === page) + '">Ficha ' + (p + 1) + '<small>' + s.good + ' / ' + PER + ' bien</small></button>'; }).join('');
+  $('#fTitle').textContent = 'Ficha ' + (page + 1) + ': ' + f.t;
+  $('#fSub').textContent = f.s;
+  $('#fBar').style.width = (good / PER * 100) + '%';
+  $('#score').textContent = good + ' de ' + PER + ' bien' + (done && done < PER ? ' · ' + (PER - done) + ' por hacer' : done === PER ? (good === PER ? ' · ¡Perfecto!' : ' · ¡Ficha terminada!') : '');
+  const tot = Object.values(A).filter(a => a.ok).length;
+  $('#tot').textContent = tot + ' / ' + EJ.length;
+  $('#totBar').style.width = (tot / EJ.length * 100) + '%';
+  $('#prev').disabled = page === 0; $('#next').disabled = page === FICHAS.length - 1;
+  const items = [];
+  for (let i = page * PER; i < page * PER + PER; i++) if (!onlyBad || (A[i] && !A[i].ok)) items.push(card(EJ[i], i));
+  $('#grid').innerHTML = items.length ? items.join('') : '<p class="empty">No tienes fallos en esta ficha. ¡Bien hecho!</p>';
+}
+
+function go(p, scroll) {
+  page = Math.max(0, Math.min(FICHAS.length - 1, p));
+  try { history.replaceState(null, '', '#ficha-' + (page + 1)); } catch (e) {}
+  save(); render();
+  if (scroll) document.querySelector('main').scrollIntoView({behavior: 'smooth'});
+}
+
+$('#grid').addEventListener('click', e => {
+  const b = e.target.closest('button[data-e]'); if (!b) return;
+  const i = Number(b.dataset.e), j = Number(b.dataset.j);
+  A[i] = {v: j, ok: j === EJ[i].correcta}; save(); render();
+});
+$('#grid').addEventListener('submit', e => {
+  e.preventDefault();
+  const i = Number(e.target.dataset.w), inp = $('#in' + i), v = inp ? inp.value : '';
+  if (!v.trim()) { if (inp) inp.focus(); return; }
+  A[i] = {v: v.trim(), ok: norm(v) === norm(EJ[i].sol)}; save(); render();
+});
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (b) go(Number(b.dataset.p)); });
+$('#prev').addEventListener('click', () => go(page - 1, true));
+$('#next').addEventListener('click', () => go(page + 1, true));
+$('#reset').addEventListener('click', () => { for (let i = page * PER; i < page * PER + PER; i++) delete A[i]; save(); render(); });
+$('#onlyBad').addEventListener('change', e => { onlyBad = e.target.checked; render(); });
+addEventListener('hashchange', () => { if (/^#ficha-[1-4]$/.test(location.hash)) { page = Number(location.hash.slice(7)) - 1; render(); } });
+
+render();
+}
+</script>
+</body>
+</html>
